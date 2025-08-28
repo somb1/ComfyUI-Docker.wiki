@@ -1,7 +1,9 @@
-## 🐳 Running on Local (Not RunPod)
+## 🐳 Running on Local
 
-You can also run this Docker image locally on your machine (e.g., Docker Desktop on Windows, macOS, or Linux).
+You can also run this Docker image locally on your machine.
 Use the following command:
+
+In Powershell,
 
 ```powershell
 docker run `
