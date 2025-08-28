@@ -38,7 +38,7 @@ If you cannot access the service (ports not opening properly), try this fix:
    ```
 2. Restart the container:
 
-   * If using **Docker Desktop** → simply restart from the UI.
+   * If using **Docker Desktop** → simply restart container from Docker Desktop.
    * Otherwise (CLI):
 
      ```cmd
