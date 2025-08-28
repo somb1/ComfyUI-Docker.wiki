@@ -3,7 +3,7 @@
 You can also run this Docker image locally on your machine (e.g., Docker Desktop on Windows, macOS, or Linux).
 Use the following command:
 
-```bash
+```powershell
 docker run `
   -d `
   -p 3001:3000 -p 8081:8080 -p 8889:8888 `
