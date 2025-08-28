@@ -1,4 +1,4 @@
-## 🐳 Running on Local
+## 🐳 Running on Local (WiP)
 
 You can also run this Docker image locally on your machine.
 Use the following command:
