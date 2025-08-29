@@ -6,20 +6,12 @@ Use the following command:
 In Powershell,
 
 ```powershell
-docker run `
-  -d `
+docker run -d --gpus all `
   -p 3001:3000 -p 8081:8080 -p 8889:8888 `
-  -e TIME_ZONE=Asia/Seoul `
-  -e ACCESS_PASSWORD="" `
-  -e INSTALL_SAGEATTENTION=True `
-  -e COMFYUI_EXTRA_ARGS="" `
-  -e PRESET_DOWNLOAD="" `
-  --gpus all `
-  --add-host=host.docker.internal:host-gateway `
-  -v comfyui:/workspace `
-  --name ComfyUI `
-  --restart always `
-  sombi/comfyui:slim-torch2.8.0-cu128-dev
+  -e ACCESS_PASSWORD="" -e TIME_ZONE=Asia/Seoul `
+  -e COMFYUI_EXTRA_ARGS="" -e INSTALL_SAGEATTENTION=True `
+  --add-host=host.docker.internal:host-gateway -v comfyui:/workspace `
+  --name ComfyUI sombi/comfyui:slim-torch2.8.0-cu128
 ```
 
 ### 📂 Persistent Storage
