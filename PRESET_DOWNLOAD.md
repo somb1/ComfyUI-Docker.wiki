@@ -206,6 +206,8 @@
 
 ## WAN22\_LIGHTNING\_LORA
 
+> https://civitai.com/models/1585622/self-forcing-causvid-accvid-lora-massive-speed-up-for-wan21-made-by-kijai?modelVersionId=2090344
+
 * **LoRA**
 
   * [Wan2.2-Lightning\_I2V-A14B-4steps-lora\_HIGH\_fp16.safetensors](https://huggingface.co/Kijai/WanVideo_comfy/blob/main/Wan22-Lightning/Wan2.2-Lightning_I2V-A14B-4steps-lora_HIGH_fp16.safetensors)
@@ -214,6 +216,8 @@
 ---
 
 ## WAN22\_NSFW\_LORA
+
+> https://civitai.com/models/1307155/wan-22-experimental-wan-general-nsfw-model?modelVersionId=2073605
 
 * **LoRA**
 
