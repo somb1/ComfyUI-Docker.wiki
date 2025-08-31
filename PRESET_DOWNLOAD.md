@@ -1,56 +1,207 @@
-| Preset Name                               | File Name / Link                                                                                                                                                                                              | Type            |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------- | --------------- |
-| WAINSFW\_V140                                  | [waiNSFWIllustrious\_v140](https://huggingface.co/Ine007/waiNSFWIllustrious_v140/resolve/main/waiNSFWIllustrious_v140.safetensors)                                                      | Checkpoints |
-| NTRMIX\_V40                                  | [ntrMIXIllustriousXL\_v40.safetensors](https://huggingface.co/personal1802/NTRMIXillustrious-XLNoob-XL4.0/blob/main/ntrMIXIllustriousXL_v40.safetensors)                                                      | Checkpoints |
-| WAN22\_TI2V\_5B                           | [umt5\_xxl\_fp8\_e4m3fn\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors)                          | Text Encoder    |
-|                                           | [wan2.2\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan2.2_vae.safetensors)                                                                       | VAE             |
-|                                           | [wan2.2\_ti2v\_5B\_fp16.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors)                                      | Diffusion Model |
-| WAN22\_T2V\_A14B                          | [umt5\_xxl\_fp8\_e4m3fn\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors)                          | Text Encoder    |
-|                                           | [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)                                                                    | VAE             |
-|                                           | [wan2.2\_t2v\_high\_noise\_14B\_fp8\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/diffusion_models/wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors) | Diffusion Model |
-|                                           | [wan2.2\_t2v\_low\_noise\_14B\_fp8\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/diffusion_models/wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors)   | Diffusion Model |
-| WAN22\_I2V\_A14B\_FP8\_SCALED             | [umt5\_xxl\_fp8\_e4m3fn\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors)                          | Text Encoder    |
-|                                           | [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)                                                                    | VAE             |
-|                                           | [wan2.2\_i2v\_high\_noise\_14B\_fp8\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/diffusion_models/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors) | Diffusion Model |
-|                                           | [wan2.2\_i2v\_low\_noise\_14B\_fp8\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/diffusion_models/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors)   | Diffusion Model |
-| WAN22\_I2V\_A14B\_FP8\_E4M3FN\_SCALED\_KJ | [umt5\_xxl\_fp8\_e4m3fn\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors)                          | Text Encoder    |
-|                                           | [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)                                                                    | VAE             |
-|                                           | [Wan2\_2-I2V-A14B-HIGH\_fp8\_e4m3fn\_scaled\_KJ.safetensors](https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled/blob/main/I2V/Wan2_2-I2V-A14B-HIGH_fp8_e4m3fn_scaled_KJ.safetensors)                      | Diffusion Model |
-|                                           | [Wan2\_2-I2V-A14B-LOW\_fp8\_e4m3fn\_scaled\_KJ.safetensors](https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled/blob/main/I2V/Wan2_2-I2V-A14B-LOW_fp8_e4m3fn_scaled_KJ.safetensors)                        | Diffusion Model |
-| WAN22\_I2V\_A14B\_FP8\_E5M2\_SCALED\_KJ | [umt5\_xxl\_fp8\_e4m3fn\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors)                      | Text Encoder    |
-|                                         | [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)                                                                | VAE             |
-|                                         | [Wan2\_2-I2V-A14B-HIGH\_fp8\_e5m2\_scaled\_KJ.safetensors](https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled/blob/main/I2V/Wan2_2-I2V-A14B-HIGH_fp8_e5m2_scaled_KJ.safetensors)                      | Diffusion Model |
-|                                         | [Wan2\_2-I2V-A14B-LOW\_fp8\_e5m2\_scaled\_KJ.safetensors](https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled/blob/main/I2V/Wan2_2-I2V-A14B-LOW_fp8_e5m2_scaled_KJ.safetensors)                        | Diffusion Model |
-| WAN22\_I2V\_A14B\_GGUF\_Q8\_0           | [umt5-xxl-encoder-Q8\_0.gguf](https://huggingface.co/city96/umt5-xxl-encoder-gguf/blob/main/umt5-xxl-encoder-Q8_0.gguf)                                                                                   | Text Encoder    |
-|                                         | [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)                                                                | VAE             |
-|                                         | [wan2.2\_i2v\_high\_noise\_14B\_Q8\_0.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_high_noise_14B_Q8_0.gguf)                                                         | Diffusion Model |
-|                                         | [wan2.2\_i2v\_low\_noise\_14B\_Q8\_0.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_low_noise_14B_Q8_0.gguf)                                                           | Diffusion Model |
-| WAN22\_I2V\_A14B\_GGUF\_Q6\_K           | [umt5-xxl-encoder-Q6\_K.gguf](https://huggingface.co/city96/umt5-xxl-encoder-gguf/blob/main/umt5-xxl-encoder-Q6_K.gguf)                                                                                   | Text Encoder    |
-|                                         | [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)                                                                | VAE             |
-|                                         | [wan2.2\_i2v\_high\_noise\_14B\_Q6\_K.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_high_noise_14B_Q6_K.gguf)                                                         | Diffusion Model |
-|                                         | [wan2.2\_i2v\_low\_noise\_14B\_Q6\_K.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_low_noise_14B_Q6_K.gguf)                                                           | Diffusion Model |
-| WAN22\_I2V\_A14B\_GGUF\_Q5\_K\_S        | [umt5-xxl-encoder-Q5\_K\_S.gguf](https://huggingface.co/city96/umt5-xxl-encoder-gguf/blob/main/umt5-xxl-encoder-Q5_K_S.gguf)                                                                              | Text Encoder    |
-|                                         | [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)                                                                | VAE             |
-|                                         | [wan2.2\_i2v\_high\_noise\_14B\_Q5\_K\_S.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_high_noise_14B_Q5_K_S.gguf)                                                    | Diffusion Model |
-|                                         | [wan2.2\_i2v\_low\_noise\_14B\_Q5\_K\_S.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_low_noise_14B_Q5_K_S.gguf)                                                      | Diffusion Model |
-| WAN22\_I2V\_A14B\_GGUF\_Q5\_K\_M        | [umt5-xxl-encoder-Q5\_K\_M.gguf](https://huggingface.co/city96/umt5-xxl-encoder-gguf/blob/main/umt5-xxl-encoder-Q5_K_M.gguf)                                                                              | Text Encoder    |
-|                                         | [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)                                                                | VAE             |
-|                                         | [wan2.2\_i2v\_high\_noise\_14B\_Q5\_K\_M.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_high_noise_14B_Q5_K_M.gguf)                                                    | Diffusion Model |
-|                                         | [wan2.2\_i2v\_low\_noise\_14B\_Q5\_K\_M.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_low_noise_14B_Q5_K_M.gguf)                                                      | Diffusion Model |
-| WAN22\_I2V\_A14B\_GGUF\_Q4\_K\_S        | [umt5-xxl-encoder-Q4\_K\_S.gguf](https://huggingface.co/city96/umt5-xxl-encoder-gguf/blob/main/umt5-xxl-encoder-Q4_K_S.gguf)                                                                              | Text Encoder    |
-|                                         | [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)                                                                | VAE             |
-|                                         | [wan2.2\_i2v\_high\_noise\_14B\_Q4\_K\_S.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_high_noise_14B_Q4_K_S.gguf)                                                    | Diffusion Model |
-|                                         | [wan2.2\_i2v\_low\_noise\_14B\_Q4\_K\_S.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_low_noise_14B_Q4_K_S.gguf)                                                      | Diffusion Model |
-| WAN22\_I2V\_A14B\_GGUF\_Q4\_K\_M        | [umt5-xxl-encoder-Q4\_K\_M.gguf](https://huggingface.co/city96/umt5-xxl-encoder-gguf/blob/main/umt5-xxl-encoder-Q4_K_M.gguf)                                                                              | Text Encoder    |
-|                                         | [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)                                                                | VAE             |
-|                                         | [wan2.2\_i2v\_high\_noise\_14B\_Q4\_K\_M.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_high_noise_14B_Q4_K_M.gguf)                                                    | Diffusion Model |
-|                                         | [wan2.2\_i2v\_low\_noise\_14B\_Q4\_K\_M.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_low_noise_14B_Q4_K_M.gguf)                                                      | Diffusion Model |
-| WAN22\_LIGHTNING\_LORA                  | [Wan2.2-Lightning\_I2V-A14B-4steps-lora\_HIGH\_fp16.safetensors](https://huggingface.co/Kijai/WanVideo_comfy/blob/main/Wan22-Lightning/Wan2.2-Lightning_I2V-A14B-4steps-lora_HIGH_fp16.safetensors)       | LoRA            |
-|                                         | [Wan2.2-Lightning\_I2V-A14B-4steps-lora\_LOW\_fp16.safetensors](https://huggingface.co/Kijai/WanVideo_comfy/blob/main/Wan22-Lightning/Wan2.2-Lightning_I2V-A14B-4steps-lora_LOW_fp16.safetensors)         | LoRA            |
-| WAN22\_NSFW\_LORA                       | [NSFW-22-H-e8.safetensors](https://huggingface.co/3dn3lt/Wan2.2-nsfw-0.08a/blob/main/NSFW-22-H-e8.safetensors)                                                                                            | LoRA            |
-| UPSCALE\_MODELS                        | [RealESRGAN\_x4plus.safetensors](https://huggingface.co/Comfy-Org/Real-ESRGAN_repackaged/blob/main/RealESRGAN_x4plus.safetensors)                                                                      | Upscale Model   |
-|                                         | [2x-AnimeSharpV4\_RCAN.safetensors](https://huggingface.co/Kim2091/2x-AnimeSharpV4/blob/main/2x-AnimeSharpV4_RCAN.safetensors)                                                                            | Upscale Model   |
-| WAN22\_S2V\_FP8\_SCALED                   | [umt5\_xxl\_fp8\_e4m3fn\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors)                          | Text Encoder    |
-|                                           | [wav2vec2\_large\_english\_fp16.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/audio_encoders/wav2vec2_large_english_fp16.safetensors)                        | Audio Encoder   |
-|                                           | [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)                                                                    | VAE             |
-|                                           | [wan2.2\_s2v\_14B\_fp8\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/blob/split_files/diffusion_models/wan2.2_s2v_14B_fp8_scaled.safetensors)                      | Diffusion Model |
+# 📑 Preset Downloads
+
+---
+
+## WAINSFW\_V140
+
+* **Checkpoints**
+
+  * [waiNSFWIllustrious\_v140.safetensors](https://huggingface.co/Ine007/waiNSFWIllustrious_v140/blob/main/waiNSFWIllustrious_v140.safetensors)
+
+---
+
+## NTRMIX\_V40
+
+* **Checkpoints**
+
+  * [ntrMIXIllustriousXL\_v40.safetensors](https://huggingface.co/personal1802/NTRMIXillustrious-XLNoob-XL4.0/blob/main/ntrMIXIllustriousXL_v40.safetensors) 
+
+---
+
+## WAN22\_TI2V\_5B
+
+* **Text Encoder**
+
+  * [umt5\_xxl\_fp8\_e4m3fn\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors)
+* **VAE**
+
+  * [wan2.2\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan2.2_vae.safetensors)
+* **Diffusion Model**
+
+  * [wan2.2\_ti2v\_5B\_fp16.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors)
+
+---
+
+## WAN22\_T2V\_A14B
+
+* **Text Encoder**
+
+  * [umt5\_xxl\_fp8\_e4m3fn\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors)
+* **VAE**
+
+  * [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)
+* **Diffusion Models**
+
+  * [wan2.2\_t2v\_high\_noise\_14B\_fp8\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/diffusion_models/wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors)
+  * [wan2.2\_t2v\_low\_noise\_14B\_fp8\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/diffusion_models/wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors)
+
+---
+
+## WAN22\_I2V\_A14B\_FP8\_SCALED
+
+* **Text Encoder**
+
+  * [umt5\_xxl\_fp8\_e4m3fn\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors)
+* **VAE**
+
+  * [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)
+* **Diffusion Models**
+
+  * [wan2.2\_i2v\_high\_noise\_14B\_fp8\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/diffusion_models/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors)
+  * [wan2.2\_i2v\_low\_noise\_14B\_fp8\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/diffusion_models/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors)
+
+---
+
+## WAN22\_I2V\_A14B\_FP8\_E4M3FN\_SCALED\_KJ
+
+* **Text Encoder**
+
+  * [umt5\_xxl\_fp8\_e4m3fn\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors)
+* **VAE**
+
+  * [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)
+* **Diffusion Models**
+
+  * [Wan2\_2-I2V-A14B-HIGH\_fp8\_e4m3fn\_scaled\_KJ.safetensors](https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled/blob/main/I2V/Wan2_2-I2V-A14B-HIGH_fp8_e4m3fn_scaled_KJ.safetensors)
+  * [Wan2\_2-I2V-A14B-LOW\_fp8\_e4m3fn\_scaled\_KJ.safetensors](https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled/blob/main/I2V/Wan2_2-I2V-A14B-LOW_fp8_e4m3fn_scaled_KJ.safetensors)
+
+---
+
+## WAN22\_I2V\_A14B\_FP8\_E5M2\_SCALED\_KJ
+
+* **Text Encoder**
+
+  * [umt5\_xxl\_fp8\_e4m3fn\_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors)
+* **VAE**
+
+  * [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)
+* **Diffusion Models**
+
+  * [Wan2\_2-I2V-A14B-HIGH\_fp8\_e5m2\_scaled\_KJ.safetensors](https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled/blob/main/I2V/Wan2_2-I2V-A14B-HIGH_fp8_e5m2_scaled_KJ.safetensors)
+  * [Wan2\_2-I2V-A14B-LOW\_fp8\_e5m2\_scaled\_KJ.safetensors](https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled/blob/main/I2V/Wan2_2-I2V-A14B-LOW_fp8_e5m2_scaled_KJ.safetensors)
+
+---
+
+## WAN22\_I2V\_A14B\_GGUF\_Q8\_0
+
+* **Text Encoder**
+
+  * [umt5-xxl-encoder-Q8\_0.gguf](https://huggingface.co/city96/umt5-xxl-encoder-gguf/blob/main/umt5-xxl-encoder-Q8_0.gguf)
+* **VAE**
+
+  * [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)
+* **Diffusion Models**
+
+  * [wan2.2\_i2v\_high\_noise\_14B\_Q8\_0.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_high_noise_14B_Q8_0.gguf)
+  * [wan2.2\_i2v\_low\_noise\_14B\_Q8\_0.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_low_noise_14B_Q8_0.gguf)
+
+---
+
+## WAN22\_I2V\_A14B\_GGUF\_Q6\_K
+
+* **Text Encoder**
+
+  * [umt5-xxl-encoder-Q6\_K.gguf](https://huggingface.co/city96/umt5-xxl-encoder-gguf/blob/main/umt5-xxl-encoder-Q6_K.gguf)
+* **VAE**
+
+  * [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)
+* **Diffusion Models**
+
+  * [wan2.2\_i2v\_high\_noise\_14B\_Q6\_K.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_high_noise_14B_Q6_K.gguf)
+  * [wan2.2\_i2v\_low\_noise\_14B\_Q6\_K.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_low_noise_14B_Q6_K.gguf)
+
+---
+
+## WAN22\_I2V\_A14B\_GGUF\_Q5\_K\_S
+
+* **Text Encoder**
+
+  * [umt5-xxl-encoder-Q5\_K\_S.gguf](https://huggingface.co/city96/umt5-xxl-encoder-gguf/blob/main/umt5-xxl-encoder-Q5_K_S.gguf)
+* **VAE**
+
+  * [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)
+* **Diffusion Models**
+
+  * [wan2.2\_i2v\_high\_noise\_14B\_Q5\_K\_S.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_high_noise_14B_Q5_K_S.gguf)
+  * [wan2.2\_i2v\_low\_noise\_14B\_Q5\_K\_S.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_low_noise_14B_Q5_K_S.gguf)
+
+---
+
+## WAN22\_I2V\_A14B\_GGUF\_Q5\_K\_M
+
+* **Text Encoder**
+
+  * [umt5-xxl-encoder-Q5\_K\_M.gguf](https://huggingface.co/city96/umt5-xxl-encoder-gguf/blob/main/umt5-xxl-encoder-Q5_K_M.gguf)
+* **VAE**
+
+  * [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)
+* **Diffusion Models**
+
+  * [wan2.2\_i2v\_high\_noise\_14B\_Q5\_K\_M.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_high_noise_14B_Q5_K_M.gguf)
+  * [wan2.2\_i2v\_low\_noise\_14B\_Q5\_K\_M.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_low_noise_14B_Q5_K_M.gguf)
+
+---
+
+## WAN22\_I2V\_A14B\_GGUF\_Q4\_K\_S
+
+* **Text Encoder**
+
+  * [umt5-xxl-encoder-Q4\_K\_S.gguf](https://huggingface.co/city96/umt5-xxl-encoder-gguf/blob/main/umt5-xxl-encoder-Q4_K_S.gguf)
+* **VAE**
+
+  * [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)
+* **Diffusion Models**
+
+  * [wan2.2\_i2v\_high\_noise\_14B\_Q4\_K\_S.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_high_noise_14B_Q4_K_S.gguf)
+  * [wan2.2\_i2v\_low\_noise\_14B\_Q4\_K\_S.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_low_noise_14B_Q4_K_S.gguf)
+
+---
+
+## WAN22\_I2V\_A14B\_GGUF\_Q4\_K\_M
+
+* **Text Encoder**
+
+  * [umt5-xxl-encoder-Q4\_K\_M.gguf](https://huggingface.co/city96/umt5-xxl-encoder-gguf/blob/main/umt5-xxl-encoder-Q4_K_M.gguf)
+* **VAE**
+
+  * [wan\_2.1\_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/blob/main/split_files/vae/wan_2.1_vae.safetensors)
+* **Diffusion Models**
+
+  * [wan2.2\_i2v\_high\_noise\_14B\_Q4\_K\_M.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_high_noise_14B_Q4_K_M.gguf)
+  * [wan2.2\_i2v\_low\_noise\_14B\_Q4\_K\_M.gguf](https://huggingface.co/bullerwins/Wan2.2-I2V-A14B-GGUF/blob/main/wan2.2_i2v_low_noise_14B_Q4_K_M.gguf)
+
+---
+
+## WAN22\_LIGHTNING\_LORA
+
+* **LoRA**
+
+  * [Wan2.2-Lightning\_I2V-A14B-4steps-lora\_HIGH\_fp16.safetensors](https://huggingface.co/Kijai/WanVideo_comfy/blob/main/Wan22-Lightning/Wan2.2-Lightning_I2V-A14B-4steps-lora_HIGH_fp16.safetensors)
+  * [Wan2.2-Lightning\_I2V-A14B-4steps-lora\_LOW\_fp16.safetensors](https://huggingface.co/Kijai/WanVideo_comfy/blob/main/Wan22-Lightning/Wan2.2-Lightning_I2V-A14B-4steps-lora_LOW_fp16.safetensors)
+
+---
+
+## WAN22\_NSFW\_LORA
+
+* **LoRA**
+
+  * [NSFW-22-H-e8.safetensors](https://huggingface.co/3dn3lt/Wan2.2-nsfw-0.08a/blob/main/NSFW-22-H-e8.safetensors)
+
+---
+
+## UPSCALE\_MODELS
+
+* **Upscale Models**
+
+  * [RealESRGAN\_x4plus.safetensors](https://huggingface.co/Comfy-Org/Real-ESRGAN_repackaged/blob/main/RealESRGAN_x4plus.safetensors)
+  * [2x-AnimeSharpV4\_RCAN.safetensors](https://huggingface.co/Kim2091/2x-AnimeSharpV4/blob/main/2x-AnimeSharpV4_RCAN.safetensors)
