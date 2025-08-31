@@ -20,6 +20,8 @@
 * `UPSCALE_MODELS`
 * `WAN22_S2V_FP8_SCALED`
 
+> 💡 Use **Ctrl+F** to quickly find the download list for a specific preset.
+
 ---
 
 ## WAINSFW\_V140
