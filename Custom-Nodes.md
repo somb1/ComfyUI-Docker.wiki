@@ -18,3 +18,4 @@
 * [ComfyUI-Crystools](https://github.com/crystian/ComfyUI-Crystools)
 * [rgthree-comfy](https://github.com/rgthree/rgthree-comfy)
 * [ComfyUI-Image-Saver](https://github.com/alexopus/ComfyUI-Image-Saver)
+* [comfy-ex-tagcomplete](https://github.com/jupo-ai/comfy-ex-tagcomplete)
