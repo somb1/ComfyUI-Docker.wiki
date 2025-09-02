@@ -221,7 +221,8 @@
 
 * **LoRA**
 
-  * [NSFW-22-H-e8.safetensors](https://huggingface.co/3dn3lt/Wan2.2-nsfw-0.08a/blob/main/NSFW-22-H-e8.safetensors)
+  * [NSFW-22-H-e8.safetensors](https://huggingface.co/sombi/comfyui_models/blob/main/Wan2.2_nsfw_lora_v0.08a/NSFW-22-H-e8.safetensors)
+  * [NSFW-22-L-e8.safetensors](https://huggingface.co/sombi/comfyui_models/blob/main/Wan2.2_nsfw_lora_v0.08a/NSFW-22-L-e8.safetensors)
 
 ---
 
